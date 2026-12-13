@@ -123,3 +123,4 @@ Yes. Every control is exposed for host automation, so you can ride width or EQ b
 Brainworx and Bx Masterdesk are trademarks of Brainworx. Windows is a trademark of Microsoft Corporation. Plugin formats and host compatibility are set by the vendor, so confirm the current release notes before updating your DAW.
 
 <!-- m:02b7325a7b -->
+
